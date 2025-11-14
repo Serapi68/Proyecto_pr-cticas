@@ -14,7 +14,7 @@ Se ha utilizado un emisor y transmisor por firmware ACCESS, aprovechando sus se√
 
 ## Herramientas:
 - Arduino IDE.
-- FrSky Taranis Q X7 ACCESS
-- ARCHER PLUS GR8
+- FrSky Taranis Q X7 ACCESS.
+- ARCHER PLUS GR8.
 - C++.
 
